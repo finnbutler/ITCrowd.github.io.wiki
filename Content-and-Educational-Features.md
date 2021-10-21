@@ -1,9 +1,9 @@
-##API and Pet Content 
+## API and Pet Content 
 
 The overall content from the API comes from Petfinder, find the docs here at https://www.petfinder.com/developers/v2/docs/. 
 The API was originally imported into our NGINX server, phpMyAdmin database on the uqcloud. And this was transitioned to our firebase where a small proportion of the pet curl request is stored. 
 
- ##Educational Content 
+ ## Educational Content 
 
 Content on the application ranges from Common Misconceptions, Emergency Knowledge, Emergency help, How to train. 
 Most of the content has been sourced and paraphrased from the following references and the content is in line with the overall 
