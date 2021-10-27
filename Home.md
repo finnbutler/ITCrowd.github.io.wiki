@@ -6,4 +6,4 @@ Welcome to the ITCrowd wiki!
 For the docs on our database please see [here](https://github.com/finnbutler/ITCrowd.github.io/wiki/Database-Structure)
 
 
-For the docs on our Frontend please see [here](https://github.com/finnbutler/ITCrowd.github.io/wiki/Front-end)
+For the docs on our Frontend please see [here](https://github.com/finnbutler/ITCrowd.github.io/wiki/Front-End-(React-Native,-Native-Base,-React-Navigiation))
