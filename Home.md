@@ -4,3 +4,6 @@ Welcome to the ITCrowd wiki!
 > Feel free to try it out, it works in real time and pulls from a live database of animals in your area. 
 
 For the docs on our database please see [here](https://github.com/finnbutler/ITCrowd.github.io/wiki/Database-Structure)
+
+
+For the docs on our Frontend please see [here](https://github.com/finnbutler/ITCrowd.github.io/wiki/Front-end)
